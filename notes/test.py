@@ -1,7 +1,4 @@
-# 키패드 누르기
+import heapq
 
-phone=[[1,2,3],[4,5,6],[7,8,9],['*',0,'#']]
-left=phone[3][0]
-right=phone[3][2]
-
-print(left,right)
+nums=[5,1,8,3]
+heapq.heapify(nums) # 힙으로 변경 
